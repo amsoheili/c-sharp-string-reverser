@@ -1,0 +1,14 @@
+/home/amir/Learn dotnet/string-reverser/bin/Debug/net9.0/string-reverser
+/home/amir/Learn dotnet/string-reverser/bin/Debug/net9.0/string-reverser.deps.json
+/home/amir/Learn dotnet/string-reverser/bin/Debug/net9.0/string-reverser.runtimeconfig.json
+/home/amir/Learn dotnet/string-reverser/bin/Debug/net9.0/string-reverser.dll
+/home/amir/Learn dotnet/string-reverser/bin/Debug/net9.0/string-reverser.pdb
+/home/amir/Learn dotnet/string-reverser/obj/Debug/net9.0/string-reverser.GeneratedMSBuildEditorConfig.editorconfig
+/home/amir/Learn dotnet/string-reverser/obj/Debug/net9.0/string-reverser.AssemblyInfoInputs.cache
+/home/amir/Learn dotnet/string-reverser/obj/Debug/net9.0/string-reverser.AssemblyInfo.cs
+/home/amir/Learn dotnet/string-reverser/obj/Debug/net9.0/string-reverser.csproj.CoreCompileInputs.cache
+/home/amir/Learn dotnet/string-reverser/obj/Debug/net9.0/string-reverser.dll
+/home/amir/Learn dotnet/string-reverser/obj/Debug/net9.0/refint/string-reverser.dll
+/home/amir/Learn dotnet/string-reverser/obj/Debug/net9.0/string-reverser.pdb
+/home/amir/Learn dotnet/string-reverser/obj/Debug/net9.0/string-reverser.genruntimeconfig.cache
+/home/amir/Learn dotnet/string-reverser/obj/Debug/net9.0/ref/string-reverser.dll
